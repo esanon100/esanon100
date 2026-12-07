@@ -4,7 +4,7 @@
 
 **SOC Analyst** · CompTIA Security+ · Threat hunting with KQL in Microsoft Sentinel and Defender for Endpoint
 
-I hunt real attacks against live Azure VMs in The Cyber Range: detecting brute-force and password-spray campaigns, triaging false positives, and documenting incidents end to end. I bring 10+ years of detail-driven work in digital operations and federal QA (Booz Allen Hamilton, supporting CMS) to every investigation.
+I hunt real attacks against live Azure VMs in The Cyber Range: detecting brute-force and password-spray campaigns, triaging false positives, and documenting incidents end to end. I bring 3 years of federal QA experience at Booz Allen Hamilton (supporting CMS) to every investigation: meticulous testing, clear documentation, and a compliance mindset.
 
 ## What I work with
 
