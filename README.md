@@ -30,7 +30,8 @@ I hunt real attacks against live Azure VMs in The Cyber Range: detecting brute-f
 ## Featured projects
 
 - **[kql-threat-hunting](https://github.com/esanon100/kql-threat-hunting)**: KQL queries and threat-hunting write-ups from hands-on SOC labs. Brute-force and password-spray detection, privilege escalation, lateral movement, and incident investigation.
--  [vulnerability-management-program](https://github.com/esanon100/vulnerability-management-program): Vulnerability management program built from scratch with Tenable on Azure VMs: policy, authenticated scanning, prioritization, and remediation. 🚧 In progress
+- **[vulnerability-management-program](https://github.com/esanon100/vulnerability-management-program)**: Vulnerability management program built from scratch with Tenable on Azure VMs: policy, authenticated scanning, prioritization, and remediation. 🚧 In progress
+- **[threat-hunting-scenario-tor](https://github.com/esanon100/threat-hunting-scenario-tor)**: Threat hunt detecting unauthorized Tor Browser use with KQL in Defender for Endpoint: download, install, launch, and Tor network connections. 🚧 In progress
 
 ## Certifications
 
