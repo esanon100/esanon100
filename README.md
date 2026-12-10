@@ -30,6 +30,7 @@ I hunt real attacks against live Azure VMs in The Cyber Range: detecting brute-f
 ## Featured projects
 
 - **[kql-threat-hunting](https://github.com/esanon100/kql-threat-hunting)**: KQL queries and threat-hunting write-ups from hands-on SOC labs. Brute-force and password-spray detection, privilege escalation, lateral movement, and incident investigation.
+-  [vulnerability-management-program](https://github.com/esanon100/vulnerability-management-program): Vulnerability management program built from scratch with Tenable on Azure VMs: policy, authenticated scanning, prioritization, and remediation. 🚧 In progress
 
 ## Certifications
 
