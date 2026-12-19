@@ -1,4 +1,4 @@
-![Eugenia Sanon, SOC Analyst and threat hunter](banner.svg)
+![Eugenia Sanon, SOC Analyst and threat hunter](banner1.svg)
 
 # Hi, I'm Eugenia 👋
 
