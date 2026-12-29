@@ -1,4 +1,4 @@
-![Eugenia Sanon, SOC Analyst and threat hunter](banner1.svg)
+![Eugenia Sanon, IT Support, IAM and SOC](banner1.svg)
 
 # Hi, I'm Eugenia 👋
 
@@ -20,6 +20,7 @@ I hunt real attacks against live Azure VMs in The Cyber Range: detecting brute-f
 
 | Area | Tools and skills |
 |---|---|
+| IAM concepts | RBAC, least privilege, user lifecycle, MFA, SSO, access reviews |
 | SIEM and XDR | Microsoft Sentinel, Microsoft Defender for Endpoint, Log Analytics |
 | Query languages | KQL (Kusto), basics of SPL |
 | Vulnerability management | Tenable |
@@ -29,6 +30,7 @@ I hunt real attacks against live Azure VMs in The Cyber Range: detecting brute-f
 
 ## Featured projects
 
+- **[iam-readiness-assessment](https://github.com/esanon100/iam-readiness-assessment)**: IAM case study for a fictional global company, from the Tata job simulation on Forage. Covers user lifecycle, access controls, compliance, and gap analysis. 🚧 In progress
 - **[kql-threat-hunting](https://github.com/esanon100/kql-threat-hunting)**: KQL queries and threat-hunting write-ups from hands-on SOC labs. Brute-force and password-spray detection, privilege escalation, lateral movement, and incident investigation.
 - **[vulnerability-management-program](https://github.com/esanon100/vulnerability-management-program)**: Vulnerability management program built from scratch with Tenable on Azure VMs: policy, authenticated scanning, prioritization, and remediation. 🚧 In progress
 - **[threat-hunting-scenario-tor](https://github.com/esanon100/threat-hunting-scenario-tor)**: Threat hunt detecting unauthorized Tor Browser use with KQL in Defender for Endpoint: download, install, launch, and Tor network connections. 🚧 In progress
