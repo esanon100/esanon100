@@ -6,7 +6,7 @@ I hunt real attacks on live Azure VMs in The Cyber Range and document incidents 
 
 <p align="center">
   <a href="https://www.linkedin.com/in/eugenia-sanon"><img src="assets/btn-linkedin.svg" width="32%" alt="LinkedIn"></a>
-  <a href="assets/Eugenia-Sanon-Resume.pdf"><img src="assets/btn-resume.svg" width="32%" alt="Résumé"></a>
+  <a href="assets/Eugenia_Sanon_Resume.pdf"><img src="assets/btn-resume.svg" width="32%" alt="Résumé"></a>
   <a href="mailto:eugeniasanon@gmail.com"><img src="assets/btn-email.svg" width="32%" alt="Email me"></a>
 </p>
 
