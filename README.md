@@ -23,7 +23,7 @@ I hunt real attacks on live Azure VMs in The Cyber Range and document incidents 
   <a href="https://github.com/esanon100/threat-hunting-scenario-tor"><img src="assets/tile-tor.svg" width="49%" alt="Tor Hunt: threat-hunting-scenario-tor"></a>
   <a href="https://github.com/esanon100/vulnerability-management-program"><img src="assets/tile-vuln.svg" width="49%" alt="Vuln Mgmt: vulnerability-management-program"></a>
   <a href="https://github.com/esanon100/kql-threat-hunting"><img src="assets/tile-kql.svg" width="49%" alt="KQL Hunting: kql-threat-hunting"></a>
-  <img src="assets/tile-iam.svg" width="49%" alt="IAM Simulation: in progress">
+  <a href="https://github.com/esanon100/iam-readiness-assessment"><img src="assets/tile-iam.svg" width="49%" alt="IAM Simulation: iam-readiness-assessment"></a>
 </p>
 
 ## What I work with
