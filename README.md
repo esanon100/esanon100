@@ -1,4 +1,4 @@
-<img src="banner1.svg" width="100%" alt="Eugenia Sanon: IT Support · IAM · SOC">
+<img src="banner1.svg?v=2" width="100%" alt="Eugenia Sanon: IT Support · IAM · SOC">
 
 ## Hi, I'm Eugenia <img src="assets/wave.svg" width="32" alt="">
 
